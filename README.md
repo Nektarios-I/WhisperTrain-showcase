@@ -28,7 +28,7 @@ Solo project. I set the goals, choose the data, check transcripts and make the d
 Python, PyTorch, Hugging Face Transformers, PEFT (LoRA), Whisper large-v3 and turbo, forced alignment, Kaggle and Colab GPUs, pytest.
 
 ```mermaid
-flowchart LR
+flowchart TD
   A[Lecture audio] --> B[Split into clips]
   B --> C[Draft text]
   C --> D[Human correction]
