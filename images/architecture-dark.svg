@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 372" width="960" height="372" role="img" aria-label="Lecture audio is split, transcribed, corrected by a person and aligned. Lecturers are kept entirely in training or in testing. A fine-tuned model is accepted only if it beats the untouched baseline." font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+<title>Lecture audio is split, transcribed, corrected by a person and aligned. Lecturers are kept entirely in training or in testing. A fine-tuned model is accepted only if it beats the untouched baseline.</title><defs>
+<marker id="mNone" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9z" fill="#7d8590"/></marker>
+<marker id="mdata" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9z" fill="#4493f8"/></marker>
+<marker id="mai" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9z" fill="#ab7df8"/></marker>
+<marker id="mok" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9z" fill="#3fb950"/></marker>
+<marker id="mhuman" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9z" fill="#d29922"/></marker>
+<marker id="mplain" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9z" fill="#9198a1"/></marker>
+<marker id="mext" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9z" fill="#9198a1"/></marker>
+</defs>
+<path d="M152 98L192 98" fill="none" stroke="#7d8590" stroke-width="1.7" marker-end="url(#mNone)"/>
+<path d="M328 98L368 98" fill="none" stroke="#7d8590" stroke-width="1.7" marker-end="url(#mNone)"/>
+<path d="M508 98L548 98" fill="none" stroke="#7d8590" stroke-width="1.7" marker-end="url(#mNone)"/>
+<path d="M708 98L748 98" fill="none" stroke="#7d8590" stroke-width="1.7" marker-end="url(#mNone)"/>
+<path d="M843 136L843 234" fill="none" stroke="#7d8590" stroke-width="1.7" marker-end="url(#mNone)"/>
+<path d="M748 272L726 272Q716 272 716 262L716 218.5Q716 208.5 706 208.5L682 208.5" fill="none" stroke="#7d8590" stroke-width="1.7" marker-end="url(#mNone)"/>
+<path d="M748 272L726 272Q716 272 716 282L716 310.5Q716 320.5 706 320.5L682 320.5" fill="none" stroke="#7d8590" stroke-width="1.7" marker-end="url(#mNone)"/>
+<path d="M589 237L589 292" fill="none" stroke="#7d8590" stroke-width="1.7" marker-end="url(#mNone)"/>
+<path d="M496 320.5L428 320.5" fill="none" stroke="#7d8590" stroke-width="1.7" marker-end="url(#mNone)"/>
+<path d="M238 320.5L172 320.5" fill="none" stroke="#3fb950" stroke-width="1.7" marker-end="url(#mok)"/>
+<path d="M333 292L333 218.5Q333 208.5 343 208.5L496 208.5" fill="none" stroke="#d29922" stroke-width="1.7" marker-end="url(#mhuman)"/>
+<rect x="16" y="60" width="136" height="76" rx="9" fill="#161b22" stroke="#3d444d" stroke-width="1.5"/>
+<text x="84" y="84.5" font-size="15.5" font-weight="600" text-anchor="middle" fill="#f0f6fc">Lecture audio</text>
+<text x="84" y="103.5" font-size="12.5" text-anchor="middle" fill="#9198a1">Greek and</text>
+<text x="84" y="122.5" font-size="12.5" text-anchor="middle" fill="#9198a1">Cypriot Greek</text>
+<rect x="192" y="60" width="136" height="76" rx="9" fill="#161b22" stroke="#4493f8" stroke-width="1.5"/>
+<text x="260" y="84.5" font-size="15.5" font-weight="600" text-anchor="middle" fill="#f0f6fc">Split</text>
+<text x="260" y="103.5" font-size="12.5" text-anchor="middle" fill="#9198a1">speech-aware</text>
+<text x="260" y="122.5" font-size="12.5" text-anchor="middle" fill="#9198a1">clips</text>
+<rect x="368" y="60" width="140" height="76" rx="9" fill="#161b22" stroke="#ab7df8" stroke-width="1.5"/>
+<text x="438" y="84.5" font-size="15.5" font-weight="600" text-anchor="middle" fill="#f0f6fc">Draft text</text>
+<text x="438" y="103.5" font-size="12.5" text-anchor="middle" fill="#9198a1">automatic</text>
+<text x="438" y="122.5" font-size="12.5" text-anchor="middle" fill="#9198a1">transcripts</text>
+<rect x="548" y="60" width="160" height="76" rx="9" fill="#161b22" stroke="#d29922" stroke-width="1.5"/>
+<text x="628" y="84.5" font-size="15.5" font-weight="600" text-anchor="middle" fill="#f0f6fc">Correction</text>
+<text x="628" y="103.5" font-size="12.5" text-anchor="middle" fill="#9198a1">checked by</text>
+<text x="628" y="122.5" font-size="12.5" text-anchor="middle" fill="#9198a1">a person</text>
+<rect x="748" y="60" width="190" height="76" rx="9" fill="#161b22" stroke="#4493f8" stroke-width="1.5"/>
+<text x="843" y="84.5" font-size="15.5" font-weight="600" text-anchor="middle" fill="#f0f6fc">Forced alignment</text>
+<text x="843" y="103.5" font-size="12.5" text-anchor="middle" fill="#9198a1">98.1% of usable</text>
+<text x="843" y="122.5" font-size="12.5" text-anchor="middle" fill="#9198a1">audio kept</text>
+<rect x="748" y="234" width="190" height="76" rx="9" fill="#161b22" stroke="#4493f8" stroke-width="1.5"/>
+<text x="843" y="258.5" font-size="15.5" font-weight="600" text-anchor="middle" fill="#f0f6fc">Split by lecturer</text>
+<text x="843" y="277.5" font-size="12.5" text-anchor="middle" fill="#9198a1">no voice appears</text>
+<text x="843" y="296.5" font-size="12.5" text-anchor="middle" fill="#9198a1">on both sides</text>
+<rect x="496" y="180" width="186" height="57" rx="9" fill="#161b22" stroke="#ab7df8" stroke-width="1.5"/>
+<text x="589" y="204.5" font-size="15.5" font-weight="600" text-anchor="middle" fill="#f0f6fc">LoRA fine-tuning</text>
+<text x="589" y="223.5" font-size="12.5" text-anchor="middle" fill="#9198a1">Kaggle and Colab GPUs</text>
+<rect x="496" y="292" width="186" height="57" rx="9" fill="#161b22" stroke="#4493f8" stroke-width="1.5"/>
+<text x="589" y="316.5" font-size="15.5" font-weight="600" text-anchor="middle" fill="#f0f6fc">Held-out evaluation</text>
+<text x="589" y="335.5" font-size="12.5" text-anchor="middle" fill="#9198a1">WER, CER, repetition</text>
+<rect x="238" y="292" width="190" height="57" rx="9" fill="#161b22" stroke="#d29922" stroke-width="1.5"/>
+<text x="333" y="316.5" font-size="15.5" font-weight="600" text-anchor="middle" fill="#f0f6fc">Beats the baseline?</text>
+<text x="333" y="335.5" font-size="12.5" text-anchor="middle" fill="#9198a1">same audio, same scoring</text>
+<rect x="16" y="292" width="156" height="57" rx="9" fill="#161b22" stroke="#3fb950" stroke-width="1.5"/>
+<text x="94" y="316.5" font-size="15.5" font-weight="600" text-anchor="middle" fill="#f0f6fc">Candidate</text>
+<text x="94" y="335.5" font-size="12.5" text-anchor="middle" fill="#9198a1">ready for wider tests</text>
+<text x="700" y="200" font-size="12.5" font-weight="600" text-anchor="middle" fill="#9198a1">train</text>
+<text x="700" y="340" font-size="12.5" font-weight="600" text-anchor="middle" fill="#9198a1">test</text>
+<text x="205" y="312.5" font-size="12.5" font-weight="600" text-anchor="middle" fill="#3fb950">yes</text>
+<text x="408" y="200" font-size="12.5" font-weight="600" text-anchor="middle" fill="#d29922">no: audit and fix</text>
+</svg>
