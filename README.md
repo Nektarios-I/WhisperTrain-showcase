@@ -43,6 +43,44 @@ General speech models struggle with Cypriot Greek, and labelled audio is scarce.
 - **Cutting audio without losing speech.** Aligning text to audio raised the usable audio kept from 88.8% to 98.1% in a test lecture.
 - **No shared voices.** Each lecturer is entirely in training or entirely in testing, and this is checked automatically.
 
+## The dataset
+
+There was no ready dataset for Cypriot lectures, so building one is most of the project.
+
+| Purpose | Usable hours |
+|---|:---:|
+| Training | 92.4 |
+| Development | 13.3 |
+| Final exam, not scored until the end | 14.7 |
+| Kept out | 16.6 |
+
+The text for these **144 lectures** is a machine-made draft, so it has to be filtered before a model may learn from it. So far 41 lectures have been cut into 6,643 clips, 37.3 hours in total.
+
+## A quality check that failed first
+
+A clip that starts in the middle of a word teaches the model something false. Two independent models therefore judged the edges of 200 random clips, and at least 95% had to be right.
+
+| Attempt | Edges right | Result |
+|---|:---:|---|
+| First | 91.2% | Failed |
+| After a new cutting rule, on a new random sample | 95.4% | Passed, narrowly |
+
+The errors came from cuts next to text that matched the sound badly. Forbidding those cuts cost 6.3 hours of audio, and I also listened to 15 clips myself: all 15 were right.
+
+## Next: one change at a time
+
+Thirteen published models are being compared before any new training. After that, each experiment changes only one thing in the same 20-hour mix:
+
+| Question | What changes |
+|---|---|
+| Does filtering help? | The same mix without the quality filter |
+| Is raw draft text good enough? | The same clips with uncorrected text |
+| Does more Cypriot from outside lectures help? | 30% outside recordings |
+| Does formal Greek help? | 10% parliament speech |
+| Can it learn to stay silent? | Clips without speech, plus light noise |
+
+The last one matters because speech models tend to invent words during silence. Models that may have seen a test set in their own training are marked and never ranked on it.
+
 ## About
 
 Solo project, in progress. I set the goals, choose the data and check transcripts; most of the code was written with AI coding agents under my direction. No lecture audio, transcripts or model weights are published. Source code is private; I am happy to walk through it in an interview.
